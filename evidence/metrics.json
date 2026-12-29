@@ -1,0 +1,31 @@
+{
+  "runs": 100,
+  "metric": "passed / attempted at each position in the fixed validator chain",
+  "validators": {
+    "no_secrets": {
+      "attempted": 100,
+      "passed": 95,
+      "pass_rate": 0.95
+    },
+    "no_pii": {
+      "attempted": 95,
+      "passed": 90,
+      "pass_rate": 0.9474
+    },
+    "severity_range": {
+      "attempted": 90,
+      "passed": 85,
+      "pass_rate": 0.9444
+    },
+    "known_source": {
+      "attempted": 85,
+      "passed": 82,
+      "pass_rate": 0.9647
+    },
+    "allowed_status": {
+      "attempted": 82,
+      "passed": 80,
+      "pass_rate": 0.9756
+    }
+  }
+}

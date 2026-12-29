@@ -1,0 +1,18 @@
+{
+  "trace_id": "business_rule_failure",
+  "status": "blocked",
+  "validation_order": [
+    "no_secrets",
+    "no_pii",
+    "severity_range",
+    "known_source",
+    "allowed_status"
+  ],
+  "payload_redacted": {
+    "severity": 8,
+    "source_id": "sensor-01",
+    "status": "open",
+    "summary": "Temperature anomaly detected"
+  },
+  "failing_rule": "severity_range"
+}

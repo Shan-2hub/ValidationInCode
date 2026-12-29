@@ -1,0 +1,16 @@
+{"event": "validation_blocked", "rule": "severity_range", "reason": "severity must be an integer from 1 to 5", "quarantine_file": "f8a40bdaefa34d8f9cff006d9995922d.json", "payload_redacted": {"severity": 8, "source_id": "sensor-01", "status": "open", "summary": "Temperature anomaly detected"}}
+{"event": "validation_blocked", "rule": "no_pii", "reason": "personal information detected", "quarantine_file": "abdabeb06dd84c83b8ada6847c4d6b15.json", "payload_redacted": {"severity": 3, "source_id": "sensor-01", "status": "open", "summary": "Reach me at [REDACTED_EMAIL]"}}
+{"event": "retry", "attempt": 1, "max_attempts": 3, "error_type": "TransientError", "backoff_seconds": 0}
+{"event": "call_timeout", "attempt": 1, "max_attempts": 1, "timeout_seconds": 0.005}
+{"event": "step_limit_reached", "limit": 2, "steps": 2}
+{"event": "token_budget_rejected", "estimated_tokens": 269, "max_tokens": 20}
+{"event": "validation_blocked", "rule": "token_budget", "reason": "estimated token budget exceeded (269 > 20)", "quarantine_file": "0354d5ba7dcd47ed8162e0ca0c6b92c4.json", "payload_redacted": {"severity": 3, "source_id": "sensor-01", "status": "open", "summary": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+PASS: valid payload passed all 5 validators
+BLOCKED: severity_range; quarantined with redaction
+BLOCKED: no_pii; quarantined with redaction
+METRICS: exported per-validator results for 100 runs
+RETRY: recovered after 2 attempts
+TIMEOUT: per-call timeout fired
+STEP LIMIT: hard cap reached at 2 iterations
+BUDGET: rejected payload (token_budget)
+EVIDENCE: traces/, quarantine/, and evidence/metrics.json

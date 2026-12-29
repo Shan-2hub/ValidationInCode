@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-29T10:22:11.459211+00:00",
+  "failing_rule": "no_pii",
+  "reason": "personal information detected",
+  "payload_redacted": {
+    "severity": 3,
+    "source_id": "sensor-01",
+    "status": "open",
+    "summary": "Reach me at [REDACTED_EMAIL]"
+  }
+}

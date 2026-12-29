@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-29T10:22:11.458210+00:00",
+  "failing_rule": "severity_range",
+  "reason": "severity must be an integer from 1 to 5",
+  "payload_redacted": {
+    "severity": 8,
+    "source_id": "sensor-01",
+    "status": "open",
+    "summary": "Temperature anomaly detected"
+  }
+}
